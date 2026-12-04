@@ -14,6 +14,12 @@
 - Vibe Coding 的「截圖」以文字紀錄欄位呈現，未實作圖片上傳。
 - 同儕互評目前採單人自評流程，未加入多人同步或分享連結。
 
+## GitHub 發布
+
+- 公開 repository：`https://github.com/sideralinccu2/261204-ai-lesson-design`
+- GitHub Pages：`https://sideralinccu2.github.io/261204-ai-lesson-design/`
+- 2026-12-04 已推送 `master` 分支；Pages 當時狀態為 `building`，首次建置可能需要稍候。
+
 ## 後續可擴充
 
 - 由教師在程式內替換案例、提示詞七欄位與學科範例。
