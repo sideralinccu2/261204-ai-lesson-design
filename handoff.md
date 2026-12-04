@@ -20,6 +20,12 @@
 - GitHub Pages：`https://sideralinccu2.github.io/261204-ai-lesson-design/`
 - 2026-12-04 已推送 `master` 分支；Pages 當時狀態為 `building`，首次建置可能需要稍候。
 
+## 2026-12-04 新增檔案
+
+- `interactive-lesson-designer-SKILL.md`：本次使用的互動教案設計技能檔。
+- `AI-教學設計互動網站-完整對話紀錄.pdf`：嵌入繁中字型並完成第一頁渲染檢查的對話紀錄 PDF。
+- `build_conversation_pdf.py`：可重新產生對話紀錄 PDF 的腳本。
+
 ## 後續可擴充
 
 - 由教師在程式內替換案例、提示詞七欄位與學科範例。
